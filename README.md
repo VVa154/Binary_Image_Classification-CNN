@@ -1,4 +1,4 @@
-# CNN and Transfer Learning Project
+# Binary Image Classification using CNN & Transfer Learning
 
 ## Project Overview
 This project demonstrates the implementation of Convolutional Neural Networks (CNN) and Transfer Learning models to classify images of two individuals: Di and Su. The project uses both a custom CNN and pre-trained models (VGG16, VGG19, InceptionV3) for image classification.
